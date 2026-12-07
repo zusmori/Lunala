@@ -12,4 +12,3 @@ A launcher for Rocket League on Windows - for Steam and Epic Games.
 
 <br>
 
-                             Lunala is an unofficial fan project and is not affiliated with Psyonix or Epic Games.
