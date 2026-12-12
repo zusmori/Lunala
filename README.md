@@ -11,3 +11,12 @@ A launcher for Rocket League on Windows - for Steam and Epic Games.
 </div>
 
 <br>
+
+Lunala is an unofficial fan project and is not affiliated with Psyonix or Epic Games.
+
+## Impressum
+
+Angaben gemäß § 5 DDG
+
+Jonathan Seidel<br>
+E-Mail: [LunalaRocketLeague@gmail.com](mailto:LunalaRocketLeague@gmail.com)
